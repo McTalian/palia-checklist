@@ -28,7 +28,7 @@ def main():
     if dry_run:
         logger.warning("Dry run mode is enabled. No changes will be made to the wiki.")
 
-    site = Site("palia.wiki.gg", path="/", clients_useragent=user_agent)
+    site = Site("paliawiki.org", path="/", clients_useragent=user_agent)
     site.login(username=wiki_config["username"], password=wiki_config["password"])
 
     logger.info("Logged in to the wiki successfully.")
